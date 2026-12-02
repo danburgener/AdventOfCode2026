@@ -1,6 +1,6 @@
 ﻿using AdventOfCode2026;
 
-IDay dayToRun = new Day01();
+IDay dayToRun = new Day02();
 
 Console.WriteLine(dayToRun.GetName());
 System.Diagnostics.Stopwatch stopwatch = new();
